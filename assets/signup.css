@@ -1,0 +1,121 @@
+.signup-box {
+    position: relative;
+    width: 400px;
+    text-align: center;
+    height: 100%;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+    box-shadow: 0px 0px 15px 2px #092146;
+    left: 35%;
+}
+
+h2 {
+    color: #092146;
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.input-box label {
+    font-size: 14px;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    transition: .3s;
+    color: #092146;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label {
+    top: -10px;
+    font-size: 10px;
+    color: #092146;
+}
+
+.input-box input {
+    width: 100%;
+    height: 40px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #092146;
+    border-bottom: 2px solid #cccccc;
+}
+
+button {
+    width: 100%;
+    height: 40px;
+    background-color: #092146;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2146cc;
+}
+
+.login-link {
+    font-size: 14px;
+    color: #2146cc;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.login-link p a {
+    color: #092146;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-link p a:hover {
+    text-decoration: underline;
+}
+
+.alert {
+    position: fixed;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5px 20px 5px 5px;
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    display: none;
+}
+
+.alert strong {
+    font-weight: bold;
+    color: #092146;
+}
+
+/* Media Queries for Mobile Responsive Design */
+@media only screen and (max-width: 600px) {
+    .signup-box {
+        width: 90%;
+        left: 5%;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    .signup-box {
+        padding: 20px;
+    }
+}

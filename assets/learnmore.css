@@ -1,0 +1,84 @@
+.more-content {
+    width: 100%;
+    height: 410px;
+    background-position: right;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #2436CC;
+}
+
+.img2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/learnmore.png);
+}
+
+.content-more {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+
+}
+
+.heading-content {
+    font-size: 26px;
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Cards */
+.card-horizontal {
+    display: flex;
+    flex: 1 1 auto;
+}
+
+#card {
+    border: 0;
+    width: 100%;
+    margin-top: 5%;
+    overflow: hidden;
+}
+
+.card-img {
+    overflow: hidden;
+    width: 500px;
+    transition: transform 0.2s;
+    height: 200px;
+    border: 0px;
+}
+
+.card-img:hover {
+    transform: scale(1.1);
+}
+
+.card-title {
+    border-bottom: 2px solid blue;
+    width: 65%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.card-body {
+
+    overflow: hidden;
+}
+
+
+.card:hover {
+    box-shadow: 2px 3px 8px rgb(58, 58, 63);
+}
+
+.rp {
+    margin-top: 5%;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.rp::first-letter {
+    text-decoration: underline #2436CC;
+
+
+}

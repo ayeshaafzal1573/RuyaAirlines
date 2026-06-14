@@ -1,0 +1,87 @@
+.home-section {
+    width: 100%;
+    height: 84%;
+}
+
+.manage-img {
+    width: 100%;
+    height: 100%;
+    background-position: right;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    color: #2436CC;
+}
+
+.manage-img {
+    background-image: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.10)), url(Images/managebanner.jpg);
+
+}
+
+.manageone {
+    display: flex;
+    margin-top: 40px;
+    color: white;
+
+}
+
+.manageone #searchone {
+    margin: 5px;
+    width: 300px;
+    border-radius: 10px;
+    height: 50px;
+}
+
+.manageone #managebutton {
+    color: white;
+    border-radius: 10px;
+    transition: 0.3s all ease-in-out;
+    background-color: #092146;
+}
+
+.manageone #managebutton:hover {
+    transform: translate3d(-25px);
+    box-shadow: 0 2px 4px #2436CC;
+}
+
+.managetwo {
+    margin-top: 70px;
+    background-color: rgba(0, 0, 0, 0.10);
+    color: white;
+    padding: 5px;
+    height: 400px;
+
+}
+
+.manageheading {
+    text-decoration: underline;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+}
+
+.container-fluid {
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .manage-img {
+        text-align: center;
+    }
+
+    .content-home {
+        margin-bottom: 20px;
+    }
+
+    .manageone {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .managelist li {
+        margin-bottom: 10px;
+    }
+}

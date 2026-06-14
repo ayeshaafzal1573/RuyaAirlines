@@ -1,0 +1,198 @@
+.ticket {
+
+    border: 1px dotted #092146;
+    border-radius: 50px;
+    height: 200px;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    background: url(Images/world.png) no-repeat center center;
+    background-size: 550px;
+    transition: all 0.3s ease-in-out;
+    box-shadow: rgba(0, 0, 0, 0.15);
+}
+
+.ticket:hover {
+    transform: translate3d(-25px);
+    box-shadow: 0 0 30px rgba(9, 39, 239, 0.2);
+}
+
+.tickethead {
+    margin-left: 10px;
+    color: #092146;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    display: flex;
+}
+
+.ticketheading {
+    margin-top: 0%;
+    padding: 0%;
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.ticketimg {
+    margin-top: 10px;
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+    padding: 0%;
+}
+
+.qrcode {
+    height: 90px;
+    width: 50px;
+    margin-top: 20px;
+}
+
+.ticket-number {
+
+    display: flex;
+    justify-content: flex-end;
+
+    padding: 30px 0 0;
+    font-size: 10px;
+}
+
+.ticketcenter {
+    display: flexbox;
+    align-items: center;
+
+    margin: 0%;
+    padding: 0%;
+    flex-direction: column;
+
+}
+
+.ticketheading {
+    text-align: center;
+    height: 20px;
+    display: flex;
+    color: #092146;
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 5px;
+    margin-left: 30px;
+
+}
+
+.admit-one {
+    position: inherit;
+    color: #092146;
+    height: 200px;
+    letter-spacing: 0.15em;
+    display: flex;
+    justify-content: space-around;
+    writing-mode: vertical-rl;
+    transform: rotate(-180deg);
+}
+
+.admit-one span:nth-child(2) {
+    color: #092146;
+    font-weight: 700;
+}
+
+
+
+h6 {
+    text-align: left;
+    display: flex;
+}
+
+.row .ticketmain {
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 700;
+    margin: 0%;
+    padding: 0%;
+}
+
+.ticketlist li {
+    list-style-type: none;
+    display: flex;
+}
+
+.ticketsub {
+    font-weight: 700;
+}
+
+.one {
+    font-weight: 400;
+    display: flex;
+}
+
+.to {
+
+    display: flex;
+
+}
+
+.ticketright {
+    display: flex;
+    border-left: 2px dashed;
+    width: 200px;
+}
+
+hgroup h4 {
+    display: flex;
+    font-size: 14px;
+    text-align: center;
+    color: #092146;
+    font-weight: 700;
+    margin-left: 5px;
+}
+
+hgroup h6 {
+    font-size: 13px;
+    margin-top: 13px;
+    margin-left: 5px;
+}
+
+/* Responsive Modifications */
+
+@media (max-width: 576px) {
+    .ticket {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .ticket:hover {
+        transform: none;
+    }
+
+    .ticketimg {
+        margin-top: 10px;
+        margin-left: 0;
+    }
+
+    .qrcode {
+        margin-top: 10px;
+    }
+
+    .ticket-number {
+        justify-content: center;
+        padding: 10px 0;
+    }
+
+    .ticketcenter {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .admit-one {
+        height: auto;
+        writing-mode: horizontal-tb;
+        transform: none;
+    }
+
+    .admit-one span:nth-child(2) {
+        display: none;
+    }
+
+    .ticketright {
+        display: none;
+    }
+}

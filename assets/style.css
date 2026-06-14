@@ -1,0 +1,542 @@
+.logo {
+    width: 80px;
+    height: 60px;
+}
+
+#dropdown {
+    font-size: 10px;
+    text-decoration: none;
+    overflow-y: scroll;
+    height: 200px;
+}
+
+/* navbar */
+#nav .nav-item .nav-link {
+
+    color: #092146;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 25px;
+    padding-left: 10px;
+    transition: border 0.2s;
+}
+
+#nav .nav-item .nav-link:hover {
+    color: #092146;
+    font-weight: 500;
+    border-bottom: 3px solid #2436CC;
+
+    border-top: #2436CC 3px solid;
+
+}
+.nav-link.active {
+    border-bottom: 2px solid #2436cc;
+}
+/* banner section */
+.home-section {
+    width: 100%;
+    height: 84%;
+}
+
+.home-content {
+    width: 100%;
+    height: 84vh;
+    background-position: right;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: -55;
+    color: #2436CC;
+}
+
+.img {
+    width: 100%;
+    height: 84vh;
+    background-position: right;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    color: #2436CC;
+}
+
+.img {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/banner.jpg);
+    animation: changeimg 10s ease-in-out infinite;
+}
+
+
+@keyframes changeimg {
+    0% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/banner.jpg);
+    }
+
+    15% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/maldives.jpg);
+    }
+
+    30% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/saudia.jpg);
+    }
+
+    45% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/dubai.jpg);
+    }
+
+    60% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/japan.jpg);
+    }
+
+    75% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/london.jpg);
+    }
+
+    100% {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/switzerland.jpg);
+    }
+}
+
+.content-home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+}
+
+.heading-home {
+    font-size: 50px;
+    font-weight: 600;
+    margin-bottom: 22px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.heading-lg-home {
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 10px 0px;
+
+    text-align: center;
+}
+
+.heading-lg-home::after {
+    content: ' ';
+
+    font-family: 'Times New Roman', Times, serif;
+    animation: changetext 10s infinite linear;
+}
+
+@keyframes changetext {
+    0% {
+        content: "Turkey";
+    }
+
+    15% {
+        content: "Maldives";
+    }
+
+    30% {
+        content: "Mecca";
+    }
+
+    45% {
+        content: "Dubai";
+    }
+
+    60% {
+        content: "Japan";
+    }
+
+    75% {
+        content: "London";
+    }
+
+    100% {
+        content: "Switzerland";
+    }
+}
+
+/* Flight Section */
+header {
+    min-height: 80vh;
+
+    flex-direction: column;
+    text-align: center;
+
+}
+
+.header-form {
+
+    color: #feffff;
+    background: rgba(0, 0, 0, 0.5);
+    display: inline-block;
+    height: 70px;
+    margin-top: 20px;
+    border-radius: 10px;
+
+}
+
+.header-form form {
+    flex-direction: row;
+
+}
+
+.header-form form .form-control {
+    color: white;
+    background: rgba(0, 0, 0, 0.2);
+
+}
+
+.header-form input [type="date"] {
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.header-form input:not([type="sumbit"])::placeholder {
+    color: #fefefe;
+
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.text {
+
+    line-height: 1.6;
+    letter-spacing: 1px;
+    color: #fafafa;
+
+}
+
+.button-header a {
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+
+    display: flex;
+    color: #fff;
+    padding: 8px 8px;
+    font-size: 10px;
+}
+
+.button-header :hover {
+    box-shadow: 2px 3px 5px #2436CC;
+}
+
+.button-header {
+    border: 1px solid #2436CC;
+    color: white;
+    display: inline-block;
+    font-size: 10px;
+    background-color: #092146;
+    margin: 2px;
+    border-radius: 10px;
+
+}
+
+
+.form-control {
+    display: flex;
+
+    margin: 0.6rem 0;
+    color: #faf8f8;
+    padding: 0.7rem;
+    font-size: 1rem;
+    background: transparent;
+    border: 1px solid #092146;
+}
+
+
+
+
+
+/* flight section end */
+.btn-home {
+    display: inline-block;
+    padding: 15px 20px;
+    background-color: #092146;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 28px 0px 0px 0px;
+    border: 2px solid #092146;
+    border-radius: 15px;
+    transition: 0.2s ease-in;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn-home:hover {
+    box-shadow: 2px 3px 5px #2436CC;
+}
+
+
+/* Selection Section */
+
+/* banner section */
+/* More Information */
+.div_1 {
+    margin: 10px;
+    width: 150px;
+    height: 150px;
+    margin-top: 30px;
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 10px;
+    position: relative;
+    left: 10%;
+
+}
+
+.div_1:hover {
+    box-shadow: 2px 3px 5px #092146;
+}
+
+.moreinfo {
+    width: 60px;
+    height: 60px;
+    border-radius: 90px;
+    margin-left: 30%;
+    margin-top: 20%;
+
+}
+
+.seat {
+    margin-left: 17%;
+    color: #0f0f0f;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+}
+
+.seat-1 {
+    margin-left: 25%;
+    color: #0f0f0f;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+}
+
+.seat-2 {
+    margin-left: 13%;
+    color: #0f0f0f;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+}
+
+.seat-3 {
+    margin-left: 28%;
+    color: #0f0f0f;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+}
+
+
+/* plan your travel */
+#plan {
+    border-top: 1px solid #092146;
+    margin-top: 30px;
+    padding-top: 40px;
+}
+
+.plan {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #092146;
+}
+
+.plan::first-letter {
+    color: #2436CC;
+    font-weight: bolder;
+}
+
+.planh6 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #092146;
+}
+
+.plancard {
+    margin: 20px;
+    width: 20%;
+    height: 150px;
+    margin-top: 30px;
+    display: inline-block;
+    position: relative;
+    left: 15%;
+    border-radius: 300px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+.plancard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+.planimg {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.planlink {
+    text-decoration: none;
+    color: #092146;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12px;
+    display: block;
+    padding: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.planlink:hover {
+    background-color: #092146;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .plancard {
+        width: 90%;
+        left: 5%;
+    }
+}
+
+/* featuredestination */
+#feature {
+    border-top: 1px solid #092146;
+    margin-top: 30px;
+    padding-top: 40px;
+}
+
+.featurecard {
+    margin: 10px;
+    width: 300px;
+    height: 200px;
+    margin-top: 50px;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    left: 8%;
+}
+
+.featurecard:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.featureimg {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+}
+
+.featurelink {
+    text-decoration: none;
+    color: #092146;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    display: block;
+    margin-top: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.featurebutton {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 8px;
+    background-color: #092146;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.featurecard:hover .featurebutton {
+    bottom: 5px;
+    opacity: 1;
+}
+
+.featurebutton:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+#flying {
+    border-top: 2px solid black;
+    text-align: center;
+}
+
+.footer {
+    margin-top: 10px;
+    position: relative;
+    width: 100%;
+    color: white;
+    background-color: #092146;
+    align-items: center;
+    text-align: center;
+    padding: 20px 50px;
+    min-height: 100px;
+    flex-direction: column;
+}
+
+#footersocial {
+    color: #092146;
+}
+
+#footersocial a:hover {
+    transform: translateY(-10px);
+}
+
+.footermenu {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.footermenu p a {
+    text-decoration: none;
+    opacity: 0.75;
+    font-weight: 500;
+    color: white;
+    padding: 10px;
+}
+
+.footermenu p a:hover {
+
+    opacity: 1;
+}

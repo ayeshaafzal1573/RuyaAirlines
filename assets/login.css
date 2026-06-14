@@ -1,0 +1,169 @@
+h2 {
+    color: #092146;
+    text-align: center;
+}
+
+.login-box {
+    position: relative;
+    width: 400px;
+    text-align: center;
+    height: 100%;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+    box-shadow: 0px 0px 15px 2px #092146;
+    left: 35%;
+}
+
+.input-box {
+    position: relative;
+    width: 310px;
+    margin: 30px 0;
+    border-bottom: 2px solid #092146;
+}
+
+.input-box label {
+    font-size: 14px;
+    pointer-events: none;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+    transition: .3s;
+    color: #092146;
+}
+
+.input-box input:focus~label,
+.input-box input:valid~label {
+    top: -20px;
+    font-size: 12px;
+    color: #092146;
+}
+
+.input-box input {
+    width: 100%;
+    height: 40px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #092146;
+}
+
+.remember-forget {
+    margin: -10px 0 15px;
+    font-size: 14px;
+    color: #2146cc;
+    display: flex;
+    justify-content: space-between;
+}
+
+.remember-forget label input {
+    margin-right: 3px;
+}
+
+.remember-forget a {
+    color: #2146cc;
+    text-decoration: none;
+}
+
+.remember-forget a:hover {
+    text-decoration: underline;
+}
+
+button {
+    width: 100%;
+    height: 40px;
+    background-color: #092146;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2146cc;
+}
+
+.continue-with {
+    font-size: 12px;
+    color: #2146cc;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+.facebook {
+    background-color: #3b5998;
+}
+
+.gmail {
+    background-color: #db4a39;
+}
+
+.facebook,
+.gmail {
+    width: 47%;
+    height: 30px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.facebook:hover,
+.gmail:hover {
+    opacity: 0.8;
+}
+
+.register-link {
+    font-size: 14px;
+    color: #092146;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.register-link p a {
+    color: #2146cc;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover {
+    text-decoration: underline;
+}
+
+/* Media Queries for Mobile Responsive Design */
+@media only screen and (max-width: 600px) {
+    .login-box {
+        width: 80%;
+        left: 10%;
+    }
+
+    .input-box {
+        width: 100%;
+    }
+
+    button,
+    .facebook,
+    .gmail {
+        width: 100%;
+    }
+}

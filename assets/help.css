@@ -1,0 +1,248 @@
+.helpimg {
+    width: 100%;
+    height: 300px;
+    background-position: right;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    color: #2436CC;
+}
+
+.helpimg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Images/helpbanner.jpg);
+}
+
+.helphead {
+    font-size: 50px;
+    font-weight: 600;
+
+
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sendmsg {
+    color: #09214C;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #2436CC;
+    border-radius: 5px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 0px 10px 10px 0px;
+    color: #09214C;
+    border: 1px solid #2436CC;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #09214C;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #2436CC;
+}
+
+ol li {
+    border: 1px solid #09214C;
+    list-style-type: none;
+    margin: 10px;
+    padding: 10px;
+    position: relative;
+
+}
+
+ol .fa-trash {
+    right: 15px;
+    position: absolute;
+    cursor: pointer;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 2rem;
+    border: 0cap;
+
+}
+
+.accordion .accordion-item {
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    border-bottom: 1px solid #09214C;
+    color: #09214C;
+}
+
+.accordion .accordion-item button[aria-expanded='true'] {
+    border-bottom: 1px solid #09214C;
+}
+
+.accordion button {
+    position: relative;
+    display: block;
+    text-align: center;
+    width: 100%;
+    padding: 1em;
+    color: #09214C;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    background: none;
+    outline: none;
+}
+
+.accordion button:hover,
+.accordion button:focus {
+    cursor: pointer;
+    color: #2436CC;
+}
+
+.accordion button:hover::after,
+.accordion button:focus::after {
+    cursor: pointer;
+    color: #09214C;
+    border: 1px solid #09214C;
+}
+
+.accordion button .icon {
+    display: inline-block;
+    position: absolute;
+    top: 18px;
+    right: 0;
+    width: 22px;
+    height: 22px;
+    border: 1px solid;
+    border-radius: 22px;
+}
+
+.accordion button .icon::before {
+    display: block;
+    position: absolute;
+    content: '';
+    top: 9px;
+    left: 5px;
+    width: 10px;
+    height: 2px;
+    background: #09214C;
+}
+
+.accordion button .icon::after {
+    display: block;
+    position: absolute;
+    content: '';
+    top: 5px;
+    left: 9px;
+    width: 2px;
+    height: 10px;
+    background: #09214C;
+}
+
+.accordion button[aria-expanded='true'] {
+    color: #09214C;
+}
+
+.accordion button[aria-expanded='true'] .icon::after {
+    width: 0;
+}
+
+.accordion button[aria-expanded='true']+.accordion-content {
+    opacity: 1;
+    max-height: 9em;
+    transition: all 200ms linear;
+    will-change: opacity, max-height;
+}
+
+.accordion .accordion-content {
+    opacity: 0;
+    max-height: 0;
+    transition: opacity 200ms linear, max-height 200ms linear;
+    will-change: opacity, max-height;
+}
+
+.accordion .accordion-content p {
+    font-size: 10px;
+
+    margin: 2em 0;
+}
+
+.map-container {
+    position: relative;
+    overflow: hidden;
+    padding-top: 40.25%;
+    /* Aspect ratio (height:width) for 16:9 */
+}
+
+.map-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 500px;
+    border: 0;
+}
+
+.helpdiv {
+    margin: 5%;
+    width: 200px;
+    height: 200px;
+    margin-top: 30px;
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 10px;
+    position: relative;
+    left: 10%;
+    transition: all 0.3s ease-in-out;
+}
+
+.helpdiv:hover {
+    transform: translateY(-30px);
+    box-shadow: 2px 3px 5px #092146;
+}
+
+.helpcard {
+    margin-left: 20%;
+    color: #0f0f0f;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.imghelp {
+    width: 80px;
+    height: 80px;
+    border-radius: 90px;
+    margin-left: 30%;
+    margin-top: 20%;
+}

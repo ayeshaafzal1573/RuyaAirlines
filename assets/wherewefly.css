@@ -1,0 +1,105 @@
+.wefly-img {
+    width: 100%;
+    height: 64vh;
+    background-position: right;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.wefly-img {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), url(Images/whereweflybanner.jpg);
+}
+
+h5 {
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+#fly-search {
+    margin-top: 30px;
+    display: flex;
+    width: 60%;
+    height: 50px;
+    border-radius: 10px;
+    border: 0;
+    box-shadow: 0px 2px 2px #2436CC;
+}
+
+.flycard {
+    margin-top: 0;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 250px;
+    height: 300px;
+    margin-top: 50px;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    display: inline-block;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    left: 3%;
+    background: transparent;
+}
+
+.flycard:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.flycardimg {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+}
+
+.flylink {
+    text-decoration: none;
+    color: #092146;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    display: block;
+    margin-top: 10px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.flybutton {
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 8px 8px;
+    background-color: #092146;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    cursor: pointer;
+    opacity: 0;
+    transition: all 0.3s ease-in-out;
+}
+.flybutton a{
+
+text-decoration: none;
+color: #fff;
+}
+.flycard:hover .flybutton {
+    bottom: 10px;
+    opacity: 1;
+}
+
+.flybutton:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
